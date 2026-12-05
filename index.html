@@ -78,7 +78,7 @@ const N=s=>s.replace(/[đĐ]/g,'d').normalize('NFD').replace(/[\u0300-\u036f]/g,
 const F=n=>n.toLocaleString('vi-VN'),pc=p=>p.w.reduce((b,w)=>b+w.v.length,0);
 let S={p:-1,w:-1,v:-1};
 const TX=D.reduce((a,p)=>a+p.w.length,0),TV=D.reduce((a,p)=>a+pc(p),0);
-$('#tot').textContent=`Sau sáp nhập: ${F(D.length)} tỉnh, thành · ${F(TX)} xã, phường · ${F(TV)} thôn, tổ dân phố`;
+$('#tot').textContent=`Sau sáp nhập: ${F(D.length)} tỉnh, thành · ${F(TX)} xã, phường · ${F(TV)} thôn, tổ dân phố, xóm`;
 // ---- combobox
 function combo(id,title,items,pick){
  const el=$('#'+id);
