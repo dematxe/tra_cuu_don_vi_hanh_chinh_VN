@@ -48,6 +48,7 @@ label b{font-weight:600;color:var(--red);font-size:13px}
 .btn{font:inherit;font-size:13px;font-weight:600;background:var(--red);color:#fff;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
 a{color:var(--red)}
 :root .btn.gm{background:var(--gold);color:#3a0a0a;text-decoration:none;display:inline-block}
+:root .btn.bd{background:transparent;color:var(--ink);border:1.5px solid var(--red);text-decoration:none;display:inline-block;padding:4.5px 11px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a{color:var(--gold)}}
 .meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;color:var(--mute);font-size:13px;margin:6px 0 12px}
 .kids{display:flex;flex-wrap:wrap;gap:6px;max-height:300px;overflow:auto;padding:2px}
@@ -111,7 +112,7 @@ function render(p,w,v){let h='';
  else{const ad=[v,w&&w.n,p.n].filter(Boolean).join(', ');
   h=`<div class="addr">${E(ad)}</div><div class="meta"><button class="btn" type="button" data-cp="${E(ad)}">Sao chép địa chỉ</button>`;
   if(w)h+=`<span>Mã đơn vị: ${E(w.c)}</span>`;
-  h+=`<a class="btn gm" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(ad+', Việt Nam')}" target="_blank" rel="noopener">Mở Google Maps</a>`;
+  h+=`<a class="btn gm" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(ad+', Việt Nam')}" target="_blank" rel="noopener">Chỉ đường bằng Google Maps</a><a class="btn bd" href="https://sapnhap.bando.com.vn/" target="_blank" rel="noopener" title="Mở bản đồ hành chính, gõ tên đơn vị vào ô tìm kiếm của trang đó">Tra vị trí trên bản đồ hành chính</a>`;
   if(w&&w.u)h+=`<a href="${E(w.u)}" target="_blank" rel="noopener">Xem văn bản nguồn</a>`;
   h+='</div>';
   if(!w)h+=`<p><b>${E(p.n)}</b> có <b>${F(p.w.length)}</b> xã/phường và <b>${F(pc(p))}</b> thôn/tổ dân phố.</p><h3>Xã/phường (${F(p.w.length)})</h3>`+kids('w',p.w.map(x=>[x.n,F(x.v.length)]),-1);
