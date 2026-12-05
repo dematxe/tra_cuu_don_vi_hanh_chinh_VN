@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tra cứu đơn vị hành chính Việt Nam 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#da251d;--deep:#4d0608;--gold:#ffcd00;--paper:#fff7de;--ink:#3a0a0a;--mute:#7d5a45;--line:#e6cf94;--hl:#ffefb0;--on:#fff;
+ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#2e0a0b;--ink:#fbe9b7;--mute:#d0b283;--line:#6b3a22;--hl:#521417;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#2e0a0b;--ink:#fbe9b7;--mute:#d0b283;--line:#6b3a22;--hl:#521417;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:15px/1.5 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);
+ background:radial-gradient(ellipse at 50% 30%,#c3160f 0,#8a0c0b 55%,var(--deep) 100%) fixed;overflow-x:hidden}
+
+}
+main{position:relative;max-width:700px;margin:0 auto;padding:28px 20px 40px;display:grid;grid-template-columns:minmax(0,640px);gap:18px;align-items:start}
+main>*{grid-column:1}
+.card{background:var(--paper);border-top:5px solid var(--gold);border-radius:6px 6px 14px 14px;padding:20px 22px;box-shadow:0 14px 40px rgba(40,0,0,.4)}
+header{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.logo{width:52px;height:52px;flex:none}
+h1{font:700 24px/1.15 Lora,Georgia,serif;margin:0;color:var(--red)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h1{color:var(--gold)}}
+header p{margin:4px 0 0;color:var(--mute);font-size:13px}
+h2{font:700 18px/1.3 Lora,Georgia,serif;margin:0 0 6px}
+.srch{position:relative;margin-bottom:14px}
+input{width:100%;font:inherit;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:8px;padding:10px 36px 10px 12px;outline:none}
+input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+input:disabled{opacity:.5;cursor:not-allowed}
+#q{border-color:var(--red);border-width:2px;font-size:16px;padding-left:14px}
+ul{list-style:none;margin:0;padding:0}
+.dd{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:300px;overflow:auto;background:var(--paper);border:1.5px solid var(--red);border-radius:8px;box-shadow:0 10px 30px rgba(40,0,0,.35)}
+.dd li{display:flex;justify-content:space-between;gap:10px;padding:8px 12px;cursor:pointer;border-bottom:1px solid var(--line)}
+.dd li:last-child{border:0}
+.dd li.on,.dd li:hover{background:var(--hl)}
+.dd small{color:var(--mute);white-space:nowrap;font-size:12px;text-align:right}
+.dd .em{color:var(--mute);cursor:default}
+.dd i{font-style:normal;color:var(--red);font-weight:600;font-size:12px;white-space:nowrap}
+.r{display:block}.r small{display:block;white-space:normal;text-align:left}
+.f{margin-bottom:12px}
+label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;margin-bottom:4px}
+label b{font-weight:600;color:var(--red);font-size:13px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) label b{color:var(--gold)}}
+.cb{position:relative}
+.x{position:absolute;right:6px;top:6px;width:28px;height:28px;border:0;border-radius:50%;background:var(--hl);color:var(--ink);font-size:18px;line-height:1;cursor:pointer}
+.addr{font:600 17px/1.4 Lora,Georgia,serif;padding:10px 12px;background:var(--hl);border-left:4px solid var(--red);border-radius:4px;margin:8px 0}
+.btn{font:inherit;font-size:13px;font-weight:600;background:var(--red);color:#fff;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
+a{color:var(--red)}
+:root .btn.gm{background:var(--gold);color:#3a0a0a;text-decoration:none;display:inline-block}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a{color:var(--gold)}}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;color:var(--mute);font-size:13px;margin:6px 0 12px}
+.kids{display:flex;flex-wrap:wrap;gap:6px;max-height:300px;overflow:auto;padding:2px}
+.kids button{font:inherit;font-size:13px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:4px 11px;cursor:pointer}
+.kids button:hover{background:var(--hl)}
+.kids button.on{background:var(--red);border-color:var(--red);color:#fff}
+.kids small{opacity:.7;margin-left:4px}
+.hint{color:var(--mute);margin:0 0 12px}
+h3{font-size:14px;margin:14px 0 8px}
+@media (max-width:860px){main{grid-template-columns:minmax(0,1fr);padding:16px 12px 32px}</style></head><body>
+<main>
+<section class="card">
+ <header><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#da251d"/><polygon fill="#ffcd00" points="24,8 28.5,19.6 40.9,20.3 31.2,28.2 34.4,40.2 24,33.4 13.6,40.2 16.8,28.2 7.1,20.3 19.5,19.6"/></svg>
+ <div><h1>Đơn vị hành chính Việt Nam</h1><p id="tot"></p></div></header>
+ <div class="srch"><input id="q" type="search" placeholder="Tìm nhanh: gõ tên tỉnh, xã, thôn…" autocomplete="off" aria-label="Tìm kiếm"><ul id="qr" class="dd" hidden></ul></div>
+ <div class="f" id="fp"></div><div class="f" id="fw"></div><div class="f" id="fv"></div>
+</section>
+<section class="card" id="out" aria-live="polite"><p class="hint">Đang tải dữ liệu…</p></section>
+</main>
+
+<script>
+const $=s=>document.querySelector(s);let D=[];
+async function init(){
+try{const r=await fetch('data.json');if(!r.ok)throw 0;D=await r.json()}catch(e){$('#out').innerHTML='<h2>Không tải được dữ liệu</h2><p class="hint">Trang cần file data.json nằm cùng thư mục và phải được mở qua địa chỉ web (GitHub Pages hoặc máy chủ cục bộ), không mở trực tiếp bằng cách bấm đúp vào file.</p>';return}
+const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const N=s=>s.replace(/[đĐ]/g,'d').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const F=n=>n.toLocaleString('vi-VN'),pc=p=>p.w.reduce((b,w)=>b+w.v.length,0);
+let S={p:-1,w:-1,v:-1};
+const TX=D.reduce((a,p)=>a+p.w.length,0),TV=D.reduce((a,p)=>a+pc(p),0);
+$('#tot').textContent=`Sau sáp nhập: ${F(D.length)} tỉnh, thành · ${F(TX)} xã, phường · ${F(TV)} thôn, tổ dân phố`;
+// ---- combobox
+function combo(id,title,items,pick){
+ const el=$('#'+id);
+ el.innerHTML=`<label for="${id}i"><span>${title}</span><b></b></label><div class="cb"><input id="${id}i" role="combobox" aria-expanded="false" aria-controls="${id}l" autocomplete="off" placeholder="Chọn hoặc gõ để lọc"><button type="button" class="x" aria-label="Bỏ chọn" hidden>×</button><ul id="${id}l" class="dd" role="listbox" hidden></ul></div>`;
+ const inp=el.querySelector('input'),ul=el.querySelector('ul'),cnt=el.querySelector('b'),x=el.querySelector('.x');
+ let L=[],a=0,typed=false,cur='';
+ const draw=()=>{const q=N(inp.value.trim());L=items().filter(o=>!typed||!q||o.k.includes(q));a=Math.max(0,Math.min(a,L.length-1));
+  ul.innerHTML=L.length?L.slice(0,400).map((o,k)=>`<li role="option" data-k="${k}"${k==a?' class="on"':''}><span>${E(o.t)}</span><small>${o.s}</small></li>`).join(''):'<li class="em">Không tìm thấy kết quả</li>'};
+ const open=()=>{if(inp.disabled)return;typed=false;a=0;draw();ul.hidden=false;inp.setAttribute('aria-expanded','true')};
+ const close=()=>{ul.hidden=true;inp.setAttribute('aria-expanded','false');inp.value=cur};
+ const choose=k=>{const o=L[k];if(!o)return;cur=o.t;x.hidden=false;close();pick(o.i)};
+ inp.onfocus=open;inp.onclick=()=>{if(ul.hidden)open()};inp.onblur=close;
+ inp.oninput=()=>{typed=true;a=0;draw();ul.hidden=false};
+ inp.onkeydown=e=>{if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();if(ul.hidden)return open();a=(a+(e.key=='ArrowDown'?1:-1)+L.length)%L.length;draw();ul.querySelector('.on')?.scrollIntoView({block:'nearest'})}
+  else if(e.key=='Enter'){e.preventDefault();choose(a)}else if(e.key=='Escape'){close();inp.blur()}};
+ ul.onmousedown=e=>{e.preventDefault();const li=e.target.closest('li[data-k]');if(li)choose(+li.dataset.k)};
+ x.onclick=()=>{cur='';inp.value='';x.hidden=true;pick(-1)};
+ return{set(t){cur=t||'';inp.value=cur;x.hidden=!cur},count(t){cnt.textContent=t},off(b){inp.disabled=b}};
+}
+const cp=combo('fp','Tỉnh / Thành phố',()=>D.map((p,i)=>({i,t:p.n,k:N(p.n),s:`${F(p.w.length)} xã/phường`})),i=>{S=i<0?{p:-1,w:-1,v:-1}:{p:i,w:-1,v:-1};sync()});
+const cw=combo('fw','Xã / Phường / Đặc khu',()=>S.p<0?[]:D[S.p].w.map((w,i)=>({i,t:w.n,k:N(w.n),s:`${F(w.v.length)} thôn/tổ`})),i=>{S.w=i;S.v=-1;sync()});
+const cv=combo('fv','Thôn / Tổ dân phố',()=>S.w<0?[]:D[S.p].w[S.w].v.map((v,i)=>({i,t:v,k:N(v),s:''})),i=>{S.v=i;sync()});
+function sync(){const p=D[S.p],w=p&&p.w[S.w],v=w&&w.v[S.v];
+ cp.set(p&&p.n);cp.count(`${F(D.length)} tỉnh, thành`);
+ cw.off(!p);cw.set(w&&w.n);cw.count(p?`${F(p.w.length)} xã/phường`:'');
+ cv.off(!w);cv.set(v);cv.count(w?`${F(w.v.length)} thôn/tổ`:'');
+ render(p,w,v)}
+const kids=(lv,arr,on)=>`<div class="kids">${arr.map((o,i)=>`<button type="button" data-lv="${lv}" data-i="${i}"${i==on?' class="on"':''}>${E(o[0])}${o[1]?`<small>${o[1]}</small>`:''}</button>`).join('')}</div>`;
+function render(p,w,v){let h='';
+ if(!p)h=`<h2>Bắt đầu tra cứu</h2><p class="hint">Gõ tên vào ô tìm kiếm, hoặc chọn một tỉnh, thành dưới đây. Mỗi ô chọn cho biết số xã, thôn bên dưới.</p>`+kids('p',D.map(q=>[q.n,F(q.w.length)]),-1);
+ else{const ad=[v,w&&w.n,p.n].filter(Boolean).join(', ');
+  h=`<div class="addr">${E(ad)}</div><div class="meta"><button class="btn" type="button" data-cp="${E(ad)}">Sao chép địa chỉ</button>`;
+  if(w)h+=`<span>Mã đơn vị: ${E(w.c)}</span>`;
+  h+=`<a class="btn gm" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(ad+', Việt Nam')}" target="_blank" rel="noopener">Mở Google Maps</a>`;
+  if(w&&w.u)h+=`<a href="${E(w.u)}" target="_blank" rel="noopener">Xem văn bản nguồn</a>`;
+  h+='</div>';
+  if(!w)h+=`<p><b>${E(p.n)}</b> có <b>${F(p.w.length)}</b> xã/phường và <b>${F(pc(p))}</b> thôn/tổ dân phố.</p><h3>Xã/phường (${F(p.w.length)})</h3>`+kids('w',p.w.map(x=>[x.n,F(x.v.length)]),-1);
+  else{h+=`<p><b>${E(w.n)}</b> có <b>${F(w.v.length)}</b> thôn/tổ dân phố.</p>`;
+   h+=w.v.length?`<h3>Thôn/tổ dân phố</h3>`+kids('v',w.v.map(x=>[x,'']),S.v):'<p class="hint">Chưa có dữ liệu thôn/tổ dân phố cho đơn vị này.</p>'}}
+ $('#out').innerHTML=h}
+$('#out').onclick=async e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.cp){const t=b.dataset.cp;try{await navigator.clipboard.writeText(t)}catch(_){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();try{document.execCommand('copy')}catch(_){}a.remove()}
+  b.textContent='Đã sao chép';setTimeout(()=>b.textContent='Sao chép địa chỉ',1600);return}
+ const i=+b.dataset.i,lv=b.dataset.lv;if(lv=='p')S={p:i,w:-1,v:-1};else if(lv=='w'){S.w=i;S.v=-1}else S.v=i;sync()};
+// ---- tìm nhanh
+let IX=null;const q=$('#q'),qr=$('#qr');let tm;
+const build=()=>{IX=[];D.forEach((p,i)=>{IX.push({k:N(p.n),n:N(p.n),t:p.n,r:'Tỉnh/thành phố',y:'Tỉnh',p:i,w:-1,v:-1});
+ p.w.forEach((w,j)=>{IX.push({k:N(w.n+' '+p.n),n:N(w.n),t:w.n,r:p.n,y:'Xã',p:i,w:j,v:-1});
+  w.v.forEach((v,m)=>IX.push({k:N(v+' '+w.n+' '+p.n),n:N(v),t:v,r:w.n+', '+p.n,y:'Thôn',p:i,w:j,v:m}))})})};
+let R=[];
+function search(){const tk=N(q.value).split(/\s+/).filter(Boolean);if(!tk.length){qr.hidden=true;return}
+ if(!IX)build();R=[];for(const o of IX){if(tk.every(t=>o.k.includes(t))){o.sc=o.n.startsWith(tk[0])?0:1;R.push(o);if(R.length>3000)break}}
+ R.sort((a,b)=>a.sc-b.sc);const top=R.slice(0,30);
+ qr.innerHTML=top.length?top.map((o,k)=>`<li class="r" data-k="${k}"><span><i>${o.y}</i> ${E(o.t)}</span><small>${E(o.r)}</small></li>`).join(''):'<li class="em">Không tìm thấy. Thử gõ ít từ hơn hoặc bỏ dấu.</li>';
+ qr.hidden=false;R=top}
+const go=o=>{S={p:o.p,w:o.w,v:o.v};qr.hidden=true;q.value='';sync();$('#out').scrollIntoView({block:'nearest',behavior:'smooth'})};
+q.oninput=()=>{clearTimeout(tm);tm=setTimeout(search,90)};
+q.onkeydown=e=>{if(e.key=='Enter'&&R[0]&&!qr.hidden)go(R[0]);if(e.key=='Escape')qr.hidden=true};
+qr.onmousedown=e=>{e.preventDefault();const li=e.target.closest('li[data-k]');if(li)go(R[+li.dataset.k])};
+q.onblur=()=>{qr.hidden=true};q.onfocus=()=>{if(q.value)search()};
+sync()}
+init();
+</script></body></html>
